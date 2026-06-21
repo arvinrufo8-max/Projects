@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G10 FX Spot Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>G10 FX Spot Dashboard</h1>
+    <div id="status">
+      <span id="last-updated">Loading…</span>
+      <button id="refresh-btn">Refresh</button>
+    </div>
+  </header>
+
+  <main>
+    <table id="fx-table">
+      <thead>
+        <tr>
+          <th>Pair</th>
+          <th>Spot</th>
+          <th>Prev Close</th>
+          <th>Change</th>
+          <th>Change %</th>
+        </tr>
+      </thead>
+      <tbody id="fx-table-body">
+        <tr><td colspan="5">Loading rates…</td></tr>
+      </tbody>
+    </table>
+    <p id="error-banner" class="hidden"></p>
+  </main>
+
+  <footer>
+    Data: <a href="https://www.frankfurter.app/" target="_blank" rel="noopener">Frankfurter API</a> (ECB reference rates). Auto-refreshes every 60s.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
